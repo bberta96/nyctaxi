@@ -1,0 +1,19 @@
+2026-06-12 10:40:26,798 INFO Writing pipeline log to C:\Users\berta\nyctaxi\logs\pipeline_20260612_104026.log
+2026-06-12 10:40:26,823 INFO All available monthly Parquet files match the reference schema.
+2026-06-12 10:40:30,684 INFO Topic nyc_taxi_2026_01 already has 6 partitions.
+2026-06-12 10:40:30,684 INFO Starting ingestion for 2026-01
+2026-06-12 10:43:07,869 INFO Finished ingestion for 2026-01
+2026-06-12 10:43:07,871 INFO Starting preprocessing for 2026-01
+2026-06-12 10:48:09,745 INFO Finished preprocessing for 2026-01
+2026-06-12 10:48:09,747 INFO Starting aggregation for 2026-01
+2026-06-12 10:49:19,060 INFO Finished aggregation for 2026-01
+2026-06-12 10:49:23,480 INFO Topic nyc_taxi_2026_02 already has 6 partitions.
+2026-06-12 10:49:23,480 INFO Starting ingestion for 2026-02
+2026-06-12 10:52:49,516 INFO Finished ingestion for 2026-02
+2026-06-12 10:52:49,517 INFO Starting preprocessing for 2026-02
+2026-06-12 10:57:28,125 INFO Finished preprocessing for 2026-02
+2026-06-12 10:57:28,128 INFO Starting aggregation for 2026-02
+2026-06-12 10:58:11,066 INFO Finished aggregation for 2026-02
+2026-06-12 10:58:11,068 INFO Starting kibana dashboard setup for all
+2026-06-12 10:58:28,868 INFO Finished kibana dashboard setup for all
+2026-06-12 10:58:28,869 INFO Monthly ingestion, preprocessing, aggregation, and dashboard setup finished.
