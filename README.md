@@ -69,6 +69,9 @@ Kibana:        http://localhost:5601
 
 ## Running the Pipeline
 
+Monthly Parquet files are not stored in this repository because they are large.
+Download the 2026 NYC TLC Yellow Taxi Trip Records from: 
+https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page.
 Place monthly files in `data/` using this filename format:
 
 ```text
